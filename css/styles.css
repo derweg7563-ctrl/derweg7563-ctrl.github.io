@@ -313,9 +313,14 @@ a:hover {
   color: var(--lilac);
 }
 
-.case-copy details p {
-  margin-top: 1em;
+.case-copy details ul {
+  margin: 1em 0 0;
+  padding-left: 1.15em;
   max-width: 40rem;
+}
+
+.case-copy details li + li {
+  margin-top: 0.55em;
 }
 
 .quote {
